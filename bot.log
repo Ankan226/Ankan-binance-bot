@@ -1,0 +1,29 @@
+2026-01-01 19:09:50,050 - INFO - market_orders - Preparing MARKET BUY order: BTCUSDT, Qty: 0.01
+2026-01-01 19:09:50,297 - ERROR - market_orders - Binance API Error: Invalid API-key, IP, or permissions for action
+2026-01-01 19:10:03,658 - INFO - twap - STARTING TWAP: BUY 0.02 BTCUSDT | 2 chunks over 1 mins
+2026-01-01 19:10:03,659 - INFO - twap - Chunk Size: 0.01 | Interval: 30.00s
+2026-01-01 19:10:03,659 - INFO - twap - Executing Chunk 1/2...
+2026-01-01 19:10:03,852 - ERROR - twap - Error on chunk 1: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-01-01 19:10:03,852 - INFO - twap - Executing Chunk 2/2...
+2026-01-01 19:10:04,000 - ERROR - twap - Error on chunk 2: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-01-01 19:10:04,024 - INFO - twap - TWAP Execution Completed.
+2026-01-01 19:18:48,941 - INFO - market_orders - Preparing MARKET BUY order: BTCUSDT, Qty: 0.01
+2026-01-01 19:18:49,207 - ERROR - market_orders - Binance API Error: Invalid API-key, IP, or permissions for action
+2026-01-01 19:22:07,053 - INFO - market_orders - Preparing MARKET BUY order: BTCUSDT, Qty: 0.01
+2026-01-01 19:22:08,081 - INFO - market_orders - SUCCESS: Order 11312567222 filled. Status: NEW
+2026-01-01 19:23:17,995 - INFO - twap - STARTING TWAP: BUY 0.02 BTCUSDT | 2 chunks over 1 mins
+2026-01-01 19:23:17,996 - INFO - twap - Chunk Size: 0.01 | Interval: 30.00s
+2026-01-01 19:23:17,996 - INFO - twap - Executing Chunk 1/2...
+2026-01-01 19:23:18,641 - INFO - twap - Chunk 1 Filled: ID 11312586577
+2026-01-01 19:23:48,642 - INFO - twap - Executing Chunk 2/2...
+2026-01-01 19:23:49,092 - INFO - twap - Chunk 2 Filled: ID 11312596766
+2026-01-01 19:23:49,092 - INFO - twap - TWAP Execution Completed.
+2026-01-01 19:42:59,105 - INFO - market_orders - Preparing MARKET BUY order: BTCUSDT, Qty: 0.01
+2026-01-01 19:42:59,932 - INFO - market_orders - SUCCESS: Order 11312940623 filled. Status: NEW
+2026-01-01 19:43:14,616 - INFO - twap - STARTING TWAP: BUY 0.02 BTCUSDT | 2 chunks over 1 mins
+2026-01-01 19:43:14,616 - INFO - twap - Chunk Size: 0.01 | Interval: 30.00s
+2026-01-01 19:43:14,617 - INFO - twap - Executing Chunk 1/2...
+2026-01-01 19:43:15,124 - INFO - twap - Chunk 1 Filled: ID 11312943458
+2026-01-01 19:43:45,125 - INFO - twap - Executing Chunk 2/2...
+2026-01-01 19:43:45,573 - INFO - twap - Chunk 2 Filled: ID 11312954625
+2026-01-01 19:43:45,574 - INFO - twap - TWAP Execution Completed.
